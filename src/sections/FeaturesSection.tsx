@@ -30,7 +30,7 @@ const FeaturesSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Card className="h-full transform-gpu transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
+              <Card className="h-full transform-gpu transition-all duration-300 hover:-translate-y-2 hover:border-primary/50 hover:shadow-[0_0_20px_hsl(var(--primary)/20%)]">
                 <CardHeader>
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
                     <feature.icon className="h-6 w-6" />

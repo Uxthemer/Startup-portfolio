@@ -23,11 +23,11 @@ const PricingSection = () => {
               key={tier.name}
               className={cn(
                 'flex flex-col',
-                tier.popular ? 'border-primary ring-2 ring-primary' : ''
+                tier.popular ? 'border-primary ring-2 ring-primary shadow-[0_0_30px_hsl(var(--primary)/30%)]' : ''
               )}
             >
               {tier.popular && (
-                <div className="rounded-t-lg bg-primary py-1.5 text-center text-sm font-semibold text-primary-foreground">
+                <div className="bg-primary-gradient rounded-t-lg py-1.5 text-center text-sm font-semibold text-primary-foreground">
                   Most Popular
                 </div>
               )}
